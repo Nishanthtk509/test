@@ -1,0 +1,231 @@
+
+.product-layout {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  gap: 65px;
+  padding-top: 30px;
+  padding-bottom: 90px;
+}
+
+.main-image {
+  overflow: hidden;
+  background: #eeeae2;
+}
+
+.main-image img {
+  width: 100%;
+  height: 570px;
+  object-fit: cover;
+  transition: .4s;
+}
+
+.thumbnail-list {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 12px;
+  margin-top: 15px;
+}
+
+.thumbnail {
+  width: 100%;
+  height: 115px;
+  object-fit: cover;
+  cursor: pointer;
+  border: 2px solid transparent;
+}
+
+.thumbnail.active,
+.thumbnail:hover {
+  border-color: #91765a;
+}
+
+.product-title {
+  font-family: 'Playfair Display',serif;
+  font-size: clamp(35px,4vw,49px);
+  line-height: 1.2;
+  margin-bottom: 15px;
+}
+
+.rating {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 13px;
+  margin-bottom: 25px;
+}
+
+.rating span {
+  color: #a4865f;
+  letter-spacing: 3px;
+}
+
+.rating a {
+  color: #777;
+  text-decoration: underline;
+}
+
+.product-price {
+  font-size: 27px;
+  font-weight: 600;
+  margin-bottom: 7px;
+}
+
+.product-price del {
+  color: #999;
+  font-size: 16px;
+  margin-left: 10px;
+}
+
+.discount {
+  color: #8b6b47;
+  font-size: 12px;
+  margin-left: 8px;
+}
+
+.tax-info {
+  font-size: 12px;
+  color: #888;
+}
+
+.description {
+  margin: 28px 0;
+  font-size: 14px;
+  line-height: 2;
+  color: #777268;
+}
+
+.option-group {
+  margin-bottom: 28px;
+}
+
+.option-group h3 {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.color-options {
+  display: flex;
+  gap: 15px;
+}
+
+.color-option {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 2px solid white;
+  outline: 1px solid transparent;
+  cursor: pointer;
+}
+
+.color-option.selected {
+  outline-color: #292720;
+}
+
+.quantity-box {
+  display: inline-flex;
+  align-items: center;
+  gap: 22px;
+  border: 1px solid #d7d1c7;
+  padding: 10px 15px;
+}
+
+.quantity-box button {
+  font-size: 19px;
+  width: 20px;
+}
+
+.purchase-buttons {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin: 30px 0;
+}
+
+.purchase-buttons button {
+  text-align: center;
+  padding: 17px 10px;
+  font-size: 11px;
+  letter-spacing: 1px;
+  border: 1px solid #292720;
+}
+
+.purchase-buttons .primary-btn {
+  background: #292720;
+  color: white;
+}
+
+.purchase-buttons .buy-btn {
+  background: #91765a;
+  border-color: #91765a;
+  color: white;
+}
+
+.purchase-buttons button:hover {
+  opacity: .8;
+}
+
+.benefits {
+  display: grid;
+  gap: 14px;
+  padding: 20px 0;
+  border-top: 1px solid #ddd7ce;
+  border-bottom: 1px solid #ddd7ce;
+  font-size: 12px;
+  color: #777268;
+}
+
+.specifications {
+  margin-top: 25px;
+}
+
+.specifications details {
+  border-bottom: 1px solid #ddd7ce;
+  padding: 18px 0;
+}
+
+.specifications summary {
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.specifications details p {
+  margin-top: 12px;
+  font-size: 13px;
+  color: #777268;
+  line-height: 1.8;
+}
+
+@media(max-width:800px) {
+  .product-layout {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .main-image img {
+    height: 450px;
+  }
+
+  .thumbnail {
+    height: 90px;
+  }
+}
+
+@media(max-width:480px) {
+  .main-image img {
+    height: 340px;
+  }
+
+  .thumbnail {
+    height: 70px;
+  }
+
+  .purchase-buttons {
+    grid-template-columns: 1fr;
+  }
+
+  .product-title {
+    font-size: 35px;
+  }
+}

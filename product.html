@@ -1,0 +1,271 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cloud Comfort Sofa | HAVEN</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="product.css">
+</head>
+
+<body class="bg-cream text-charcoal">
+
+<header class="navbar">
+  <a href="index.html" class="logo">HAVEN.</a>
+
+  <nav id="navMenu">
+    <a href="index.html">Home</a>
+    <a href="index.html#categories">Categories</a>
+    <a href="index.html#products">Shop</a>
+    <a href="index.html#about">Our Story</a>
+  </nav>
+
+  <div class="flex items-center gap-5">
+    <a href="index.html#products" class="text-sm">Continue Shopping</a>
+    <button onclick="showCart()">
+      Bag (<span id="cartCount">0</span>)
+    </button>
+    <button id="menuBtn" class="menu-btn">☰</button>
+  </div>
+</header>
+
+<main>
+
+
+<!-- PRODUCT DETAILS -->
+<section class="container product-layout">
+
+  <!-- IMAGE GALLERY -->
+  <div class="gallery">
+
+    <div class="main-image">
+      <img id="mainImage"
+        src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=1000"
+        alt="Cloud Comfort Sofa">
+    </div>
+
+    <div class="thumbnail-list">
+      <img class="thumbnail active"
+        src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=500"
+        onclick="changeImage(this)" alt="Sofa front view">
+
+      <img class="thumbnail"
+        src="https://images.unsplash.com/photo-1550254478-ead40cc54513?w=500"
+        onclick="changeImage(this)" alt="Sofa interior view">
+
+      <img class="thumbnail"
+        src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=500"
+        onclick="changeImage(this)" alt="Sofa in living room">
+
+      <img class="thumbnail"
+        src="https://images.unsplash.com/photo-1538688423619-a81d3f23454b?w=500"
+        onclick="changeImage(this)" alt="Furniture detail">
+    </div>
+
+  </div>
+
+  <!-- PRODUCT INFORMATION -->
+  <div class="product-details">
+
+    
+    <h1 class="product-title">Cloud Comfort Sofa</h1>
+
+    <div class="rating">
+      <span>★★★★★</span>
+      <a href="#reviews">(128 customer reviews)</a>
+    </div>
+
+    <div class="product-price">
+      ₹45,999
+      <del>₹54,999</del>
+      <span class="discount">16% OFF</span>
+    </div>
+
+    <p class="tax-info">Inclusive of applicable taxes.</p>
+
+    <div class="description">
+      Experience ultimate comfort with our Cloud Comfort Sofa.
+      Designed with premium upholstery, a soft cushioned seat
+      and an elegant silhouette, it brings timeless sophistication
+      to your living space.
+    </div>
+
+    <!-- COLORS -->
+    <div class="option-group">
+      <h3>Choose Color: <span id="selectedColor">Cream</span></h3>
+
+      <div class="color-options">
+        <button class="color-option selected"
+          style="background:#d8cbb9"
+          data-color="Cream"
+          aria-label="Cream"></button>
+
+        <button class="color-option"
+          style="background:#a58d72"
+          data-color="Walnut"
+          aria-label="Walnut"></button>
+
+        <button class="color-option"
+          style="background:#77736b"
+          data-color="Grey"
+          aria-label="Grey"></button>
+
+        <button class="color-option"
+          style="background:#e7e1d8"
+          data-color="Ivory"
+          aria-label="Ivory"></button>
+      </div>
+    </div>
+
+    <!-- QUANTITY -->
+    <div class="option-group">
+      <h3>Quantity</h3>
+
+      <div class="quantity-box">
+        <button id="minusBtn" aria-label="Decrease quantity">−</button>
+        <span id="quantity">1</span>
+        <button id="plusBtn" aria-label="Increase quantity">+</button>
+      </div>
+    </div>
+
+    <!-- BUTTONS -->
+    <div class="purchase-buttons">
+      <button id="addCartBtn" class="primary-btn">
+        ADD TO CART
+      </button>
+
+      <button id="buyNowBtn" class="buy-btn">
+        BUY NOW 
+      </button>
+    </div>
+
+    <div class="benefits">
+      <div> Free delivery on eligible orders</div>
+      <div> Secure payment options</div>
+      <div> Quality craftsmanship</div>
+    </div>
+
+    <!-- PRODUCT INFO -->
+    <div class="specifications">
+      <details open>
+        <summary>Product Description</summary>
+        <p>
+          A beautifully designed sofa made for everyday comfort.
+          Its timeless design complements modern and classic interiors.
+        </p>
+      </details>
+
+      <details>
+        <summary>Specifications</summary>
+        <p>Material: Premium upholstery</p>
+        <p>Frame: Solid wood</p>
+        <p>Seating: 3 seater</p>
+        <p>Style: Contemporary</p>
+        <p>Color: Multiple options</p>
+      </details>
+
+      <details>
+        <summary>Shipping & Returns</summary>
+        <p>Delivery estimates and return eligibility will be
+        confirmed at checkout.</p>
+      </details>
+    </div>
+
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews" class="section container">
+
+  <div class="section-heading">
+    <h2>Customer Reviews</h2>
+    <p>What our customers say about this product.</p>
+  </div>
+
+  <div class="grid md:grid-cols-3 gap-5">
+
+    <div class="review-card">
+      <div class="stars">★★★★★</div>
+      <p>The sofa is extremely comfortable and looks beautiful!</p>
+      <h3>Emily R.</h3>
+    </div>
+
+    <div class="review-card">
+      <div class="stars">★★★★★</div>
+      <p>Excellent quality and a lovely addition to our home.</p>
+      <h3>James T.</h3>
+    </div>
+
+    <div class="review-card">
+      <div class="stars">★★★★★</div>
+      <p>Beautiful design and wonderful finishing details.</p>
+      <h3>Sophia M.</h3>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- RELATED PRODUCTS -->
+<section class="section bg-[#eeeae2]">
+  <div class="container">
+    <div class="section-heading">
+      <h2>You May Also Like</h2>
+      <p>Discover more pieces for your home.</p>
+    </div>
+
+    <div id="relatedProducts"
+      class="grid grid-cols-2 md:grid-cols-4 gap-5">
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container footer-grid">
+
+    <div>
+      <h2 class="logo">HAVEN.</h2>
+      <p>Thoughtful furniture for beautiful living.</p>
+    </div>
+
+    <div>
+      <h4>EXPLORE</h4>
+      <a href="index.html">Home</a>
+      <a href="index.html#products">Shop</a>
+      <a href="index.html#about">Our Story</a>
+    </div>
+
+    <div>
+      <h4>HELP</h4>
+      <a href="#">Contact</a>
+      <a href="#">Shipping</a>
+      <a href="#">Returns</a>
+    </div>
+
+    <div>
+      <h4>FOLLOW US</h4>
+      <a href="#">Instagram</a>
+      <a href="#">Pinterest</a>
+    </div>
+
+  </div>
+
+  <div class="copyright">
+    © 2026 HAVEN. All rights reserved.
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<script src="product.js"></script>
+
+</body>
+</html>
